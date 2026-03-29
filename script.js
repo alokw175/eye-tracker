@@ -243,7 +243,7 @@ startBtn.addEventListener('click', async () => {
     if (!cameraInit) {
         try {
             const stream = await navigator.mediaDevices.getUserMedia({
-                video: { width: 640, height: 480 }
+                video: { facingMode: "user" }
             });
             videoElement.srcObject = stream;
             
